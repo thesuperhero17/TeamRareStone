@@ -45,6 +45,46 @@
                    ],
     "artworks":  [
                      {
+                         "src":  "01_Nikke/1116_Anis.jpg",
+                         "title":  "Anis",
+                         "cat":  "nikke",
+                         "r18":  false,
+                         "xLink":  "https://x.com/RARESTONE3/status/2130067333934944636",
+                         "addedDate":  "2026-12-07T22:30:01"
+                     },
+                     {
+                         "src":  "01_Nikke/1115_Helm.jpg",
+                         "title":  "Helm",
+                         "cat":  "nikke",
+                         "r18":  false,
+                         "xLink":  "https://x.com/RARESTONE3/status/2127530614454894942",
+                         "addedDate":  "2026-11-30T22:30:00"
+                     },
+                     {
+                         "src":  "01_Nikke/0114_Viper.jpg",
+                         "title":  "Viper",
+                         "cat":  "nikke",
+                         "r18":  false,
+                         "xLink":  "https://x.com/RARESTONE3/status/2124993898225529203",
+                         "addedDate":  "2026-11-23T22:30:00"
+                     },
+                     {
+                         "src":  "01_Nikke/0113_Alice.jpg",
+                         "title":  "Alice",
+                         "cat":  "nikke",
+                         "r18":  false,
+                         "xLink":  "https://x.com/RARESTONE3/status/2122102350416695784",
+                         "addedDate":  "2026-11-15T23:00:01"
+                     },
+                     {
+                         "src":  "01_Nikke/0112_LittleMermaid.jpg",
+                         "title":  "LittleMermaid",
+                         "cat":  "nikke",
+                         "r18":  false,
+                         "xLink":  "https://x.com/RARESTONE3/status/2117383754842804355",
+                         "addedDate":  "2026-11-02T22:30:00"
+                     },
+                     {
                          "src":  "01_Nikke/0111_TTSTAR.jpg",
                          "title":  "TTSTAR",
                          "cat":  "nikke",
@@ -931,6 +971,22 @@
                          "r18":  false,
                          "xLink":  "https://x.com/RARESTONE3/status/1606725881367785474",
                          "addedDate":  "2022-12-24T18:57:56"
+                     },
+                     {
+                         "src":  "02_Trickcal/0053_Speaki.jpg",
+                         "title":  "Speaki",
+                         "cat":  "trickcal",
+                         "r18":  false,
+                         "xLink":  "https://x.com/RARESTONE3/status/2122819575373041769",
+                         "addedDate":  "2026-11-17T22:30:01"
+                     },
+                     {
+                         "src":  "02_Trickcal/0052_Dudu.jpg",
+                         "title":  "Dudu",
+                         "cat":  "trickcal",
+                         "r18":  false,
+                         "xLink":  "https://x.com/RARESTONE3/status/2119558082648764848",
+                         "addedDate":  "2026-11-08T22:30:01"
                      },
                      {
                          "src":  "02_Trickcal/0051_Ui(Memory).jpg",
